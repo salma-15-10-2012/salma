@@ -1,0 +1,220 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+img{
+    width: 100%;
+}
+.abdo1{
+
+
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding-left:60px ;
+padding-top:10px ;
+padding-right: 60px;
+padding-bottom: 10px;
+box-sizing: border-box;
+
+}
+
+.abdo1 img{
+width: 130px;
+}
+
+
+.hero{
+    background-image: url("https://motaheresa.github.io/template.HTML-CSS/landing.jpg");
+    height: 92vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-size: cover;
+
+}
+
+.hero h1{
+    font-size: 55px;
+    color: #10c1b7;
+}
+
+.hero p{
+    font-size: 20px;
+    font-family: cursive;
+}
+
+
+
+
+
+
+
+.section2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    background-color: #e9eeee;
+    text-align: center;
+    font-family: cursive;
+
+}
+
+
+.section2 div{
+    padding-bottom: 30px;
+    padding-top: 30px;
+    width: 350px;
+
+}
+
+svg{
+    fill: rgb(11, 239, 239);
+}
+
+.section2 div h2{
+    color: rgb(11, 239, 239);
+}
+
+
+.section3{
+    background-color: #dee3e3;
+    padding: 20px;
+}
+.section3titel{
+    padding-bottom: 50px;
+}
+.section3titel h1{
+    color: #c9cbcb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+
+}
+.section3titel p{
+    color: #b4b8b8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+.section3cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding-bottom: 50px;
+}
+.section3cards div{
+    width: 350px;
+    background-color: white;
+    border-radius: 10px;
+    
+    
+}
+.section3cards img{
+    width: 100%;
+}
+
+.section3cards  div h4{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.section3cards div p{
+padding-left: 20px;
+padding-bottom: 10px;
+}
+
+.section4{
+    background-color: white;
+    padding: 50px;
+
+}
+.section4num{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 20px;
+}
+
+.section4num h1{
+color: #a8aaaa;
+font-size: 90px;
+}
+.section4num p{
+    color: #7f7f7f;
+    padding-bottom: 40px;
+}
+.section4nums img{
+    border: #10c1b7 50px solid;
+    width: 70%;}
+
+.section4nums{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.section4nums p{
+    padding-top: 50px;
+    color: black;
+    
+}
+
+.section4nums .num1{ 
+font-weight :600 ;
+}
+.section4nums div{
+    flex:1 ;
+}
+.section5{
+    background-color:#7f7f7f;
+    padding: 20px;
+    padding-bottom: 70px;
+}
+.section5title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.section5title h1{
+    color:#a8aaaa;
+    font-size: 80px;
+
+
+}
+.section5title p{
+    font-size: 20px;
+    padding-bottom: 70px;
+}
+.section5cards{
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.section5cardsname{
+    font-weight: 900;
+    color: rgb(2, 2, 56);
+}
+.section5cardsname1{
+    font-weight: 900;
+    color: aqua;
+}
+.section5cardssalma{
+    background-color: #0d023b;
+    color: #dee3e3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+}
+
